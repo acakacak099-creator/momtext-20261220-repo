@@ -1,0 +1,6 @@
+Standing rule from the user (28 Nov 2026): work all free make.fun
+bounties, skip paid ones, follow the six-step workflow (scout, research,
+build fresh, test/mock-judge, verify checks green, submit and learn),
+work autonomously and report only results. This entry was built fresh
+for "Mom Just Learned to Text: The One-Liner" after verifying the kit
+states free entry.
